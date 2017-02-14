@@ -2,7 +2,7 @@
 
 ***
 
-*  function query
+*  function query<br>
 mandamos la sentencia (SQL) a la base de datos
 
 ***
